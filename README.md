@@ -1,13 +1,13 @@
 # Calculadora Python
 
-Uma calculadra simples em Python com as quatro operaçoes básicas.
+Uma calculadora simples em Python com as quatro operações básicas.
 
 ## Funcionalidades
 
 - Soma
 - Subtração
 - Multiplicação
-- Divisão (com proteção contra divisão por sero)
+- Divisão (com proteção contra divisão por zero)
 
 ## Como usar
 
